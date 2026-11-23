@@ -1,7 +1,7 @@
 ---
 eleventyExcludeFromCollections: true
 
-title: Fairfax Media (now Nine) – Good Food.
+title: "Fairfax Media (now Nine) – Good Food."
 Name: Menka Nasta
 Position: Head of Customer Loyalty Marketing
 Website: https://www.smh.com.au/goodfood
